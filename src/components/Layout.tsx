@@ -6,7 +6,7 @@ import { hotel } from '../data/hotel'
 const links = [['Home', '/'], ['About', '/about'], ['Rooms & Suites', '/rooms'], ['Amenities', '/amenities'], ['Gallery', '/gallery'], ['Contact', '/contact']]
 
 export function Brand({ light = false }: { light?: boolean }) {
-  return <Link className={`brand ${light ? 'brand-light' : ''}`} to="/" aria-label="Shri Hari Ram Dham home"><span className="brand-symbol" aria-hidden="true"><span>H</span></span><span className="brand-copy"><strong>SHRI HARI RAM DHAM</strong><small>VRINDAVAN</small></span></Link>
+  return <Link className={`brand ${light ? 'brand-light' : ''}`} to="/" aria-label="Shri Hari Ram Dham home"><span className="brand-symbol" aria-hidden="true"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-12-08%20at%2011.51.56%20PM-Photoroom-BKxYhFwREGZ6iJHKFyy3iSErdCUo3S.png" alt="" width="48" height="48" /></span><span className="brand-copy"><strong>SHRI HARI RAM DHAM</strong><small>VRINDAVAN</small></span></Link>
 }
 
 export function Header() {
