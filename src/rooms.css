@@ -1,0 +1,10 @@
+.room-card { overflow: hidden; }
+.room-card > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.room-card-body { display: flex; flex-direction: column; align-items: flex-start; }
+.room-card-body .room-sample-label { margin: 0 0 .75rem; color: var(--burgundy); font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.room-card-body .room-meta { margin-top: auto; color: var(--burgundy); font-weight: 600; }
+.room-sample-notice { max-width: 52rem; margin: 0 0 2rem; padding: 1rem 1.25rem; border: 1px solid var(--sand); background: var(--ivory); line-height: 1.6; }
+.room-sample-notice strong { color: var(--burgundy); }
+.detail-image + .room-sample-notice { margin-top: 1rem; }
+.room-detail-amenities { display: flex; flex-wrap: wrap; gap: .6rem; padding: 0; list-style: none; }
+.room-detail-amenities li { padding: .55rem .8rem; border: 1px solid var(--sand); font-size: .85rem; }

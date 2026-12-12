@@ -22,10 +22,12 @@ export type Room = {
   bathroom?: string
   amenities?: string[]
   policies?: string
+  sample?: boolean
 }
 
-// Add only hotel-verified room categories and details here.
-export const rooms: Room[] = []
+import { rooms as roomContent } from 'virtual:room-content'
+
+export const rooms: Room[] = roomContent
 
 export const faqs = [
   ['What room categories are available?', 'Please contact the property for the current room categories, configurations and availability.'],
