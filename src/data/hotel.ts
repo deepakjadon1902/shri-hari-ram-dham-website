@@ -13,6 +13,7 @@ export const hotel = {
 export type Room = {
   slug: string
   name: string
+  category: 'double' | 'four-bed'
   description: string
   image?: string
   price?: string

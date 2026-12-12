@@ -8,3 +8,10 @@
 .detail-image + .room-sample-notice { margin-top: 1rem; }
 .room-detail-amenities { display: flex; flex-wrap: wrap; gap: .6rem; padding: 0; list-style: none; }
 .room-detail-amenities li { padding: .55rem .8rem; border: 1px solid var(--sand); font-size: .85rem; }
+.room-groups { display: flex; flex-direction: column; gap: 5rem; }
+.room-group-heading { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 2rem; }
+.room-group-heading h2 { margin-bottom: 0; }
+.room-group-heading p { max-width: 20rem; }
+.room-card-body .room-size { margin-top: 0; }
+@media (max-width: 640px) { .room-group-heading { align-items: start; flex-direction: column; } }
+

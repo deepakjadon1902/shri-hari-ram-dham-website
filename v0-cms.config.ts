@@ -9,6 +9,7 @@ export default defineConfig({
       titleField: 'name',
       schema: z.object({
         name: z.string().min(1),
+        category: z.enum(['double', 'four-bed']),
         description: fields.textarea(),
         image: fields.image(),
         occupancy: z.string(),
