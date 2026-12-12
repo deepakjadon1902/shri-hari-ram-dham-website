@@ -29,5 +29,5 @@ export default defineConfig({
       })
     },
   }],
-  server: { allowedHosts: ['shri-hari-ram-dham-website-6ccd36a36e21ad35.v0.build', 'sb-3flmyznrvh2m.vercel.run', 'sb-2vm4de0qsfna.vercel.run'] },
+  server: { allowedHosts: ['shri-hari-ram-dham-website-6ccd36a36e21ad35.v0.build', 'sb-3flmyznrvh2m.vercel.run', 'sb-2vm4de0qsfna.vercel.run', 'sb-1migowpbyqup.vercel.run'] },
 })
