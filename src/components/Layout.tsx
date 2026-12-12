@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
-import { ArrowUpRight, Menu, Phone, X } from 'lucide-react'
+import { ArrowUpRight, Menu, MessageCircle, Phone, X } from 'lucide-react'
 import { hotel } from '../data/hotel'
 
 const links = [['Home', '/'], ['About', '/about'], ['Rooms & Suites', '/rooms'], ['Amenities', '/amenities'], ['Gallery', '/gallery'], ['Contact', '/contact']]
@@ -18,4 +18,4 @@ export function Footer() {
   return <footer className="footer"><div className="container footer-grid"><div><Brand light /><p>A quiet pause for your journey to the sacred city of Vrindavan.</p><a className="footer-link" href={hotel.whatsapp} target="_blank" rel="noreferrer">Talk to us on WhatsApp <ArrowUpRight size={15} /></a></div><div><h3>EXPLORE</h3><Link to="/about">Our story</Link><Link to="/rooms">Rooms & suites</Link><Link to="/amenities">Amenities</Link><Link to="/gallery">Gallery</Link></div><div><h3>PLAN YOUR STAY</h3><Link to="/contact">Enquire now</Link><Link to="/faq">Frequently asked questions</Link><Link to="/privacy">Privacy information</Link><Link to="/terms">Terms & conditions</Link></div><div><h3>FIND US</h3><p>{hotel.address}</p><a href={hotel.phoneHref}>{hotel.phone}</a><a href={`mailto:${hotel.email}`}>{hotel.email}</a></div></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} Shri Hari Ram Dham. All rights reserved.</span><span>Made for meaningful journeys.</span></div></footer>
 }
 
-export function FloatingContactActions() { return <a className="floating-contact" href={hotel.whatsapp} target="_blank" rel="noreferrer" aria-label="Enquire on WhatsApp"><span>✆</span><span>LET’S TALK</span></a> }
+export function FloatingContactActions() { return <a className="floating-contact" href={hotel.whatsapp} target="_blank" rel="noreferrer" aria-label="Enquire on WhatsApp"><MessageCircle size={18} aria-hidden="true" /><span>LET’S TALK</span></a> }
