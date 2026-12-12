@@ -6,7 +6,7 @@ import { hotel } from '../data/hotel'
 const links = [['Home', '/'], ['About', '/about'], ['Rooms & Suites', '/rooms'], ['Amenities', '/amenities'], ['Gallery', '/gallery'], ['Contact', '/contact']]
 
 export function Brand({ light = false }: { light?: boolean }) {
-  return <Link className={`brand ${light ? 'brand-light' : ''}`} to="/" aria-label="Shri Hari Ram Dham home"><span className="brand-symbol" aria-hidden="true">✧<span>ॐ</span></span><span className="brand-copy"><strong>SHRI HARI RAM DHAM</strong><small>VRINDAVAN</small></span></Link>
+  return <Link className={`brand ${light ? 'brand-light' : ''}`} to="/" aria-label="Shri Hari Ram Dham home"><span className="brand-symbol" aria-hidden="true"><span>H</span></span><span className="brand-copy"><strong>SHRI HARI RAM DHAM</strong><small>VRINDAVAN</small></span></Link>
 }
 
 export function Header() {
